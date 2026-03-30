@@ -1,0 +1,20 @@
+C:\Users\user\Desktop\SOFT CLUB\5.PostgresSQL\lesson 9 Dopper\bin\Debug\net9.0\lesson 9 Dopper.exe
+C:\Users\user\Desktop\SOFT CLUB\5.PostgresSQL\lesson 9 Dopper\bin\Debug\net9.0\lesson 9 Dopper.deps.json
+C:\Users\user\Desktop\SOFT CLUB\5.PostgresSQL\lesson 9 Dopper\bin\Debug\net9.0\lesson 9 Dopper.runtimeconfig.json
+C:\Users\user\Desktop\SOFT CLUB\5.PostgresSQL\lesson 9 Dopper\bin\Debug\net9.0\lesson 9 Dopper.dll
+C:\Users\user\Desktop\SOFT CLUB\5.PostgresSQL\lesson 9 Dopper\bin\Debug\net9.0\lesson 9 Dopper.pdb
+C:\Users\user\Desktop\SOFT CLUB\5.PostgresSQL\lesson 9 Dopper\bin\Debug\net9.0\Dapper.dll
+C:\Users\user\Desktop\SOFT CLUB\5.PostgresSQL\lesson 9 Dopper\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\user\Desktop\SOFT CLUB\5.PostgresSQL\lesson 9 Dopper\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\user\Desktop\SOFT CLUB\5.PostgresSQL\lesson 9 Dopper\bin\Debug\net9.0\Npgsql.dll
+C:\Users\user\Desktop\SOFT CLUB\5.PostgresSQL\lesson 9 Dopper\obj\Debug\net9.0\lesson 9 Dopper.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\SOFT CLUB\5.PostgresSQL\lesson 9 Dopper\obj\Debug\net9.0\lesson 9 Dopper.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\SOFT CLUB\5.PostgresSQL\lesson 9 Dopper\obj\Debug\net9.0\lesson 9 Dopper.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\SOFT CLUB\5.PostgresSQL\lesson 9 Dopper\obj\Debug\net9.0\lesson 9 Dopper.AssemblyInfo.cs
+C:\Users\user\Desktop\SOFT CLUB\5.PostgresSQL\lesson 9 Dopper\obj\Debug\net9.0\lesson 9 Dopper.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\SOFT CLUB\5.PostgresSQL\lesson 9 Dopper\obj\Debug\net9.0\lesson 9.92BE6378.Up2Date
+C:\Users\user\Desktop\SOFT CLUB\5.PostgresSQL\lesson 9 Dopper\obj\Debug\net9.0\lesson 9 Dopper.dll
+C:\Users\user\Desktop\SOFT CLUB\5.PostgresSQL\lesson 9 Dopper\obj\Debug\net9.0\refint\lesson 9 Dopper.dll
+C:\Users\user\Desktop\SOFT CLUB\5.PostgresSQL\lesson 9 Dopper\obj\Debug\net9.0\lesson 9 Dopper.pdb
+C:\Users\user\Desktop\SOFT CLUB\5.PostgresSQL\lesson 9 Dopper\obj\Debug\net9.0\lesson 9 Dopper.genruntimeconfig.cache
+C:\Users\user\Desktop\SOFT CLUB\5.PostgresSQL\lesson 9 Dopper\obj\Debug\net9.0\ref\lesson 9 Dopper.dll
